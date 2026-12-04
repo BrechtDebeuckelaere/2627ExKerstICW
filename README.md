@@ -17,3 +17,12 @@ maak een class voor de matchen:
 
 1. je moet een match kunnen toevoegen (op basis van 2 speler id's (die moeten bestaan!))
 2. je moet de resultaten kunnen toevoegen op basis van een matchID
+
+<!--
+const matchx = new Match(101,103)
+Matchx.getMatchID() // return match ID
+Match.setScore(Matchx, [1, 0]) // static method
+Matchx.setScore(1,0)
+Matchx.setScore(2,0)
+Matchx.setScore(3,0)
+ -->

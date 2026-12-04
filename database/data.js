@@ -21,11 +21,11 @@ const spelers = [
   },
 ];
 
-const matchen = [
+const match = [
   {
     id: 501,
     spelers: [101, 102],
-    resultaat: [2, 3], // aantal gewonnen sets
+    resultaat: [2, 3], // aantal gewonnen sets max 3
   },
   {
     id: 502,
