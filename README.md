@@ -20,7 +20,7 @@ maak een class voor de matchen:
 
 <!--
 const matchx = new Match(101,103)
-Matchx.getMatchID() // return match ID
+Matchx.MatchID // return match ID
 Match.setScore(Matchx, [1, 0]) // static method
 Matchx.setScore(1,0)
 Matchx.setScore(2,0)
