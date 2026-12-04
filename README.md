@@ -9,6 +9,7 @@ Bouw een server op met volgende specs.
 2. http://localhost:3001/scores/:userID => geef de scores terug als een array van objecten (1 score --> {idMatch:x , spelers: [naam1, naam2] score:[sp1, sp2]})
 3. http://localhost:3001/gewonnen/:userID => geef de matchID's van de gewonnen matchen
 4. http://localhost:3001/match/:IDMatch => geef de spelers weer die in die match speelden
+5. http://localhost:3001 -- ZELF AANVULLEN => maakt een match tussen 2 spelers aan (voorlopig zonder resultaat)
 
 ## opgave 2
 
