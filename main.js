@@ -18,11 +18,42 @@ app.get("/scores/:userID", (req, res) => {
 });
 
 app.get("/gewonnen/:userID", (req, res) => {
-  matchIdIsIn = match.filter((checkmatch) =>
-    checkmatch.spelers.includes(req.params.userID),
+  matchIdIsIn = match.filter(
+    (checkMatch) =>
+      checkMatch["spelers"][0] == req.params.userID ||
+      checkMatch["spelers"][1] == req.params.userID,
   );
-  res.send(matchIdIsIn);
+
+  matchWon = matchIdIsIn.filter(
+    (matchID) => matchID.resultaat[1] > matchID.resultaat[0],
+  );
+
+  matchIdWon = matchWon.map((matchCheck) => matchCheck.id);
+
+  res.send(matchIdWon);
 });
+
+app.get("/match/:IDMatch", (req, res) => {
+  correctMatch = match.find(
+    (matchCheck) => matchCheck.id == req.params.IDMatch,
+  );
+
+  res.send(correctMatch);
+});
+
+app.get(
+  "/newMatch/matchid/:id/speler1id/:speler1id/speler2id/:speler2id",
+  (req, res) => {
+    speler1 = req.params.speler1id;
+    speler2 = req.params.speler2id;
+    id = req.params.id;
+    res.send({
+      "id": id,
+      "spelers": [speler1, speler2],
+      "resultaat": [],
+    });
+  },
+);
 
 //{
 //  id: 501,
