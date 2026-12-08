@@ -78,3 +78,5 @@ const match = [
     resultaat: [0, 3],
   },
 ];
+
+module.exports = { spelers, match };

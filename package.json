@@ -1,0 +1,21 @@
+{
+  "name": "2627exkersticw",
+  "version": "1.0.0",
+  "description": "Je bouwt een website op voor het bijhouden van de scores van ping-pong competitie.\r Bouw een server op met volgende specs.",
+  "homepage": "https://github.com/brechtbeuck/2627ExKerstICW#readme",
+  "bugs": {
+    "url": "https://github.com/brechtbeuck/2627ExKerstICW/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brechtbeuck/2627ExKerstICW.git"
+  },
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
